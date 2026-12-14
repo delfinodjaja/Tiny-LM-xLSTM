@@ -7,8 +7,8 @@ Small xLSTM language models trained from scratch on an RTX 5050 laptop GPU, usin
 
 | Model | Parameters | Weights |
 |---|---|---|
-| Tiny-LM-xLSTM-21M-base | ~21M | [Hugging Face] (https://huggingface.co/delfinodjaja123/Tiny-LM-xLSTM-21M-base) |
-| Tiny-LM-xLSTM-50M-base | 52.1M | [Hugging Face] (https://huggingface.co/delfinodjaja123/Tiny-LM-xLSTM-50M-base) |
+| Tiny-LM-xLSTM-21M-base | ~21M | [Hugging Face](https://huggingface.co/delfinodjaja123/Tiny-LM-xLSTM-21M-base) |
+| Tiny-LM-xLSTM-50M-base | 52.1M | [Hugging Face](https://huggingface.co/delfinodjaja123/Tiny-LM-xLSTM-50M-base) |
 
 ## Quick start
 
